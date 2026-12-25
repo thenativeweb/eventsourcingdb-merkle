@@ -19,8 +19,7 @@ export const sourceFlags = {
 };
 
 export type Source =
-	| { type: 'backup'; filePath: string }
-	| { type: 'database'; url: string; apiToken: string };
+	{ type: 'backup'; filePath: string } | { type: 'database'; url: string; apiToken: string };
 
 // getSource returns the source that the flags name, or why they do not name
 // exactly one. The messages name the flags, never the token, so that it does
