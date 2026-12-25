@@ -1,6 +1,6 @@
 {
 	"name": "eventsourcingdb-merkle",
-	"version": "4.0.13",
+	"version": "4.0.14",
 	"description": "Merkle tree utilities for EventSourcingDB backups and databases.",
 	"author": {
 		"name": "the native web GmbH",
@@ -17,13 +17,13 @@
 		"commands": "./dist/commands"
 	},
 	"dependencies": {
-		"@oclif/core": "5.1.17",
-		"eventsourcingdb": "2.3.3"
+		"@oclif/core": "5.1.18",
+		"eventsourcingdb": "2.3.4"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.6.10",
+		"@biomejs/biome": "2.6.11",
 		"@types/node": "26.6.12",
-		"tsx": "4.23.15",
+		"tsx": "4.23.16",
 		"typescript": "7.0.2"
 	},
 	"scripts": {

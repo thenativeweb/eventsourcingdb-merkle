@@ -74,8 +74,7 @@ export const calculateMerkleRoot = (hashes: string[], options: MerkleTreeOptions
 // A proof as the tree gives it, without the ID of its event, which the tree
 // does not know in versions 1 and 2.
 export type TreeProof =
-	| Omit<MerkleProofWithSides, 'eventId'>
-	| Omit<MerkleProofVersion3, 'eventId'>;
+	Omit<MerkleProofWithSides, 'eventId'> | Omit<MerkleProofVersion3, 'eventId'>;
 
 export const generateMerkleProof = (
 	hashes: string[],
